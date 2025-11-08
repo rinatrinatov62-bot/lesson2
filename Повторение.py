@@ -1,0 +1,5 @@
+car = ('BMW', 'MERS', 'TAYOTA')
+lst = list(car)
+lst.append('TESLA')
+cart = tuple(lst)
+print(cart) 
